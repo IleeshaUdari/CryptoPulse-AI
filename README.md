@@ -343,4 +343,4 @@ Future upgrades:
 
 # 👨‍💻 Developed By
 
->>> Public Project >>> FastAPI + LangChain + Streamlit Application Built ❤️ by <a href="https://github.com/IleeshaUdari"><strong>M.G.Ileesha Udari Sasmitha</strong></a>
+ FastAPI + LangChain + Streamlit Application Built ❤️ by <a href="https://github.com/IleeshaUdari"><strong>M.G.Ileesha Udari Sasmitha</strong></a>
